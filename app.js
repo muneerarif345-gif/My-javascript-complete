@@ -1,0 +1,7 @@
+alert("                                                  Jhone Doe")
+alert("                                               15 years old")
+alert("                   Certified Mobile Application Development")
+alert("                                                            PIZZA\n                                                            PIZZ\n                                                            PIZ\n                                                            PI\n                                                            P")
+alert("                    My email address is example@exampl.com ")
+alert("                I am trying to leam form the Book A smarter\n                way to leam javascript")
+alert("                  ▬▬▬▬▬▬▬▬▬ஜ۩۞۩ஜ▬▬▬▬▬▬▬▬▬")
